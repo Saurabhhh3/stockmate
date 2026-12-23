@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Build outputs
+dist/
+frontend/dist/
+target/
+backend/target/
+*.war
+*.jar
+!**/gradle/wrapper/gradle-wrapper.jar
+
+# Environment variables & local secrets
+.env
+.env.local
+.env.*.local
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+
+# Local Spring Boot configuration (keep application.properties.example tracked)
+backend/src/main/resources/application.properties
+backend/src/main/resources/application-local.properties
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# IDE & Editor files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
